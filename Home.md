@@ -17,6 +17,8 @@ Comprobamos que todos los test se han ejecutado sin errores y se han completado 
 <p align="center">
  <img src="https://i.imgur.com/1i0fGZq.png" width="350" height="300">
 </p>
+<br>
+Obtenemos un 80% de cobertura en todo el proyecto. Un 100% de cobertura en los 3 test ejecutados ya que no se lanza ningún error, un 83% de cobertura en la clase Main y un 70% de cobertura en la clase Triangulo ya que es donde capturamos las excepciones y no se lanza ninguna.
 <p align="center">
  <img src="https://i.imgur.com/znDPRCt.png" width="600" height="700">
 </p>
@@ -35,6 +37,7 @@ Como podemos observar en el análisis Surefire Report hemos obtenido 3 tests, co
 ***
 
 ## Análisis JaCoCo
+Tras el análisis de JaCoCo podemos observar que la cobertura de Missed Instruction es de 74% y el de Missed Branches es de 53% en todo el proyecto.
 <p align="center">
  <img src="https://i.imgur.com/kYlc6ab.png" width="600" height="150">
 </p>
