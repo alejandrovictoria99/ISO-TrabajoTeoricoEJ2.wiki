@@ -47,3 +47,30 @@ Tras el análisis de JaCoCo podemos observar que la cobertura de Missed Instruct
 <p align="center">
  <img src="https://i.imgur.com/bl0LIEy.png" width="600" height="230">
 </p>
+<br>
+<br>
+
+# Practica de Mantenimiento
+## Plan de Mantenimiento
+Tras realizar los cambios en el archivo pom.xml e importar los plugin correspondientes, observamos los resultados de los reportes PMD y de Find Bug Detector.
+<p align="center">
+ <img src="https://i.imgur.com/zs9y1gy.png" width="700" height="500">
+</p>
+<br>
+<p align="center">
+ <img src="https://i.imgur.com/ox3S47W.png" width="700" height="500">
+</p>
+<br>
+Como podemos analizar en el reporte de PMD tenemos 5 fallos de reglas de Prioridad 4, que nos advierten de usos de parentesis inadecuados en las lineas 21 y 23 de la clase Main y de la linea 48 en la clase Triangulo. <br>
+En  el reporte de FindBug Detector obtenemos 3 bugs de Prioridad Media en la clase Main y se deben a un mal nombramiento de los métodos.
+<br>
+
+## Resultados Corección
+Tras evaluar los reportes y ver los fallos y bugs de nuestro proyecto llevamos a cabo sus pertinentes soluciones y realizamos otra vez el análasis de los reportes obteniendo los siguientes resultados. <br>
+<p align="center">
+ <img src="https://i.imgur.com/bYyuHXX.png" width="400" height="180">
+</p>
+<p align="center">
+ <img src="https://i.imgur.com/A4lavKJ.png" width="600" height="300">
+</p>
+Como podemos observar ya no obtenemos ningún tipo de error o de bug.
