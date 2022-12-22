@@ -65,7 +65,7 @@ Como podemos analizar en el reporte de PMD tenemos 5 fallos de reglas de Priorid
 En  el reporte de FindBug Detector obtenemos 3 bugs de Prioridad Media en la clase Main y se deben a un mal nombramiento de los métodos.
 <br>
 
-## Resultados Corección
+## Resultados Corrección
 Tras evaluar los reportes y ver los fallos y bugs de nuestro proyecto llevamos a cabo sus pertinentes soluciones y realizamos otra vez el análasis de los reportes obteniendo los siguientes resultados. <br>
 <p align="center">
  <img src="https://i.imgur.com/bYyuHXX.png" width="400" height="180">
